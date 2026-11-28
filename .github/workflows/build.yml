@@ -10,6 +10,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The project requires this file to exist; create an empty one if missing
+      - name: Create .env.example if missing
+        run: '[ -f .env.example ] || echo "# placeholder" > .env.example'
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -17,7 +21,7 @@ jobs:
 
       # Android SDK is preinstalled on the runner; just accept licenses
       - name: Accept Android SDK licenses
-        run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
+        run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
 
       - uses: gradle/actions/setup-gradle@v4
         with:
@@ -27,10 +31,6 @@ jobs:
       - name: Set app name
         run: |
           sed -i 's|<string name="app_name">[^<]*</string>|<string name="app_name">The needed AZAN</string>|' app/src/main/res/values/strings.xml
-
-      # Optional: only needed if the app uses the Gemini API
-      # - name: Add Gemini key
-      #   run: echo "GEMINI_API_KEY=${{ secrets.GEMINI_API_KEY }}" > .env
 
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
