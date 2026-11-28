@@ -1,0 +1,6 @@
+{
+  "name": "مؤذن",
+  "description": "تطبيق مؤذن يعمل بالكامل بدون إنترنت لمواقيت الصلاة في مصر بحساب الهيئة المصرية العامة للمساحة وتحكم يدوي صارم بالتوقيت الصيفي والشتوي وصوت الأذان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

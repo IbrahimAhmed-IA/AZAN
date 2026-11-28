@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">مؤذن</string>
+    <string name="app_subtitle">مواقيت الصلاة لمصر • بدون إنترنت</string>
+
+    <!-- Navigation tabs -->
+    <string name="nav_prayers">المواقيت</string>
+    <string name="nav_qibla_tasbih">القبلة والأذكار</string>
+    <string name="nav_calendar">التقويم</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Prayer names -->
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+
+    <!-- Timezone & DST -->
+    <string name="winter_time_label">التوقيت الشتوي (UTC+2)</string>
+    <string name="summer_time_label">التوقيت الصيفي (UTC+3)</string>
+    <string name="winter_short">شتوي UTC+2</string>
+    <string name="summer_short">صيفي UTC+3</string>
+    <string name="manual_dst_notice">التحكم اليدوي مفعل • لا يتأثر بتوقيت النظام أو الإنترنت</string>
+
+    <!-- Audio Controls -->
+    <string name="test_adhan">تجربة الأذان</string>
+    <string name="stop_adhan">إيقاف الأذان</string>
+    <string name="test_pre_alert">تجربة التنبيه</string>
+    <string name="adhan_playing_now">جاري تشغيل الأذان الآن</string>
+    <string name="pre_alert_playing_now">تنبيه: اقترب موعد الصلاة</string>
+    <string name="volume_label">مستوى الصوت</string>
+    <string name="choose_custom_audio">تغيير صوت الأذان من الجهاز</string>
+    <string name="restore_default_audio">استعادة الأذان الأساسي</string>
+    <string name="default_audio_name">الأذان الأساسي المرفق</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_adhan">تنبيهات الأذان</string>
+    <string name="notification_channel_adhan_desc">تشغيل الأذان التلقائي وإشعارات دخول وقت الصلاة</string>
+    <string name="notification_channel_reminder">تنبيه قبل الصلاة</string>
+    <string name="notification_channel_reminder_desc">تذكير صوتي قبل دخول وقت الصلاة</string>
+    <string name="notification_prayer_title">حان الآن موعد أذان %1$s</string>
+    <string name="notification_prayer_body">حسب التوقيت المحلي لمحافظة %1$s (%2$s)</string>
+    <string name="notification_pre_alert_title">اقترب موعد صلاة %1$s</string>
+    <string name="notification_pre_alert_body">متبقي %1$d دقائق على أذان %2$s في %3$s</string>
+</resources>
